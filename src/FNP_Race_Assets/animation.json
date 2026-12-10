@@ -1,0 +1,58 @@
+{
+  "canvas": {
+    "width": 256,
+    "height": 256
+  },
+  "frames": [
+    {
+      "file": "run-01.png",
+      "durationMs": 90,
+      "headgearOffset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "file": "run-02.png",
+      "durationMs": 90,
+      "headgearOffset": {
+        "x": 1,
+        "y": 2
+      }
+    },
+    {
+      "file": "run-03.png",
+      "durationMs": 90,
+      "headgearOffset": {
+        "x": -2,
+        "y": 0
+      }
+    },
+    {
+      "file": "run-04.png",
+      "durationMs": 90,
+      "headgearOffset": {
+        "x": -1,
+        "y": -3
+      }
+    },
+    {
+      "file": "run-05.png",
+      "durationMs": 90,
+      "headgearOffset": {
+        "x": 0,
+        "y": -4
+      }
+    }
+  ],
+  "chickens": [
+    "calico",
+    "charcoal",
+    "chestnut",
+    "golden",
+    "lavender",
+    "silver-blue",
+    "speckled",
+    "white"
+  ]
+}
