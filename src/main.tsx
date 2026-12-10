@@ -1,6 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App.tsx';
+import DemoPage from './race/DemoPage.tsx';
 import './style.css';
 
 // Performance monitoring
@@ -22,10 +23,11 @@ const hideInitialLoading = () => {
 // Create root and render app
 const root = ReactDOM.createRoot(document.getElementById('app')!);
 
+// Página oculta de demonstração (sem link em nenhum lugar do app)
+const isDemoRoute = /^\/demo\/?$/.test(window.location.pathname);
+
 root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
+  <React.StrictMode>{isDemoRoute ? <DemoPage /> : <App />}</React.StrictMode>
 );
 
 // Hide loading screen after React has rendered
